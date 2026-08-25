@@ -28,7 +28,3 @@ Software Engineering · C++ · Robotics
 > *(list your best repositories here once you have them)*
 
 ---
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gabr1elDefault&show_icons=true&theme=default" />
-</p>
